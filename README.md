@@ -151,6 +151,4 @@ Backend desarrollado en FastAPI integrado con una aplicación Android para valid
 
 ### *"La tecnología tiene mayor impacto cuando se utiliza para resolver problemas reales."*
 
-⭐ ¡Gracias por visitar mi perfil! Si alguno de mis proyectos te interesa, no dudes en ponerte en contacto conmigo.
-
 </div>
